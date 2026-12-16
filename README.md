@@ -64,11 +64,9 @@
 <div align="center">
 
 ### 🚀 Languages
-<p>
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" alt="Python" />
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="70" alt="JavaScript" />
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="70" alt="C++" />
-</p>
+
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=javascript)
 
 ### 🎨 Frontend
 ![React](https://skillicons.dev/icons?i=react)
@@ -92,8 +90,6 @@
 ![Postman](https://skillicons.dev/icons?i=postman)
 ![Vercel](https://skillicons.dev/icons?i=vercel)
 ![Figma](https://skillicons.dev/icons?i=figma)
-
-</p>
 
 </div>
 
